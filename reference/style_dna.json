@@ -1,0 +1,304 @@
+{
+  "source": "ref/reference.mp4",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 53.398,
+    "has_audio": true,
+    "video_codec": "vp9",
+    "color_transfer": "smpte170m",
+    "aspect": "9:16"
+  },
+  "pacing": {
+    "cuts": 18,
+    "hard_cuts": 2,
+    "jump_cuts": 16,
+    "shots": 19,
+    "cuts_per_minute": 20.2,
+    "shot_len_median": 2.97,
+    "shot_len_mean": 2.81,
+    "shot_len_p10": 0.29,
+    "shot_len_p90": 5.2,
+    "shot_len_min": 0.13,
+    "shot_len_max": 5.5,
+    "cuts_in_first_3s": 1,
+    "cuts_per_minute_by_third": [
+      20.2,
+      13.5,
+      27.0
+    ],
+    "cut_times": [
+      {
+        "t": 0.267,
+        "kind": "jump",
+        "score": 0.086
+      },
+      {
+        "t": 3.333,
+        "kind": "jump",
+        "score": 0.061
+      },
+      {
+        "t": 4.633,
+        "kind": "jump",
+        "score": 0.065
+      },
+      {
+        "t": 5.967,
+        "kind": "jump",
+        "score": 0.101
+      },
+      {
+        "t": 9.567,
+        "kind": "jump",
+        "score": 0.177
+      },
+      {
+        "t": 13.6,
+        "kind": "jump",
+        "score": 0.263
+      },
+      {
+        "t": 18.633,
+        "kind": "jump",
+        "score": 0.27
+      },
+      {
+        "t": 21.1,
+        "kind": "jump",
+        "score": 0.103
+      },
+      {
+        "t": 26.6,
+        "kind": "jump",
+        "score": 0.101
+      },
+      {
+        "t": 31.8,
+        "kind": "jump",
+        "score": 0.088
+      },
+      {
+        "t": 37.0,
+        "kind": "jump",
+        "score": 0.039
+      },
+      {
+        "t": 41.433,
+        "kind": "jump",
+        "score": 0.062
+      },
+      {
+        "t": 42.867,
+        "kind": "jump",
+        "score": 0.047
+      },
+      {
+        "t": 46.267,
+        "kind": "hard",
+        "score": 0.369
+      },
+      {
+        "t": 49.233,
+        "kind": "jump",
+        "score": 0.05
+      },
+      {
+        "t": 49.367,
+        "kind": "jump",
+        "score": 0.04
+      },
+      {
+        "t": 51.1,
+        "kind": "jump",
+        "score": 0.065
+      },
+      {
+        "t": 51.4,
+        "kind": "hard",
+        "score": 0.283
+      }
+    ]
+  },
+  "color": {
+    "rgb_mean": [
+      228.94,
+      228.58,
+      225.0
+    ],
+    "rgb_std": [
+      55.91,
+      57.0,
+      61.46
+    ],
+    "luma_mean": 228.4,
+    "luma_std": 56.93,
+    "saturation_mean": 0.035,
+    "warmth": 0.015,
+    "palette": [
+      {
+        "hex": "#f0f0f0",
+        "share": 0.813
+      },
+      {
+        "hex": "#d0d0d0",
+        "share": 0.035
+      },
+      {
+        "hex": "#101010",
+        "share": 0.029
+      },
+      {
+        "hex": "#f0f0d0",
+        "share": 0.012
+      },
+      {
+        "hex": "#b0b0b0",
+        "share": 0.011
+      },
+      {
+        "hex": "#707050",
+        "share": 0.009
+      },
+      {
+        "hex": "#909090",
+        "share": 0.009
+      },
+      {
+        "hex": "#707070",
+        "share": 0.009
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "integrated_lufs": -15.3,
+    "loudness_range_lu": 7.6,
+    "true_peak_dbfs": -0.2,
+    "quiet_floor_lufs": -25.9,
+    "pauses_over_0_18s": 5,
+    "pause_mean_s": 0.21,
+    "rms_floor_dbfs": -47.3,
+    "music_bed": "unknown (tight cuts or room tone hide it) - ask the user or listen"
+  },
+  "speech": {
+    "note": "openai-whisper not installed; skipped (pip install openai-whisper)"
+  },
+  "shots": [
+    {
+      "i": 1,
+      "start": 0.0,
+      "end": 0.267,
+      "len": 0.267
+    },
+    {
+      "i": 2,
+      "start": 0.267,
+      "end": 3.333,
+      "len": 3.066
+    },
+    {
+      "i": 3,
+      "start": 3.333,
+      "end": 4.633,
+      "len": 1.3
+    },
+    {
+      "i": 4,
+      "start": 4.633,
+      "end": 5.967,
+      "len": 1.334
+    },
+    {
+      "i": 5,
+      "start": 5.967,
+      "end": 9.567,
+      "len": 3.6
+    },
+    {
+      "i": 6,
+      "start": 9.567,
+      "end": 13.6,
+      "len": 4.033
+    },
+    {
+      "i": 7,
+      "start": 13.6,
+      "end": 18.633,
+      "len": 5.033
+    },
+    {
+      "i": 8,
+      "start": 18.633,
+      "end": 21.1,
+      "len": 2.467
+    },
+    {
+      "i": 9,
+      "start": 21.1,
+      "end": 26.6,
+      "len": 5.5
+    },
+    {
+      "i": 10,
+      "start": 26.6,
+      "end": 31.8,
+      "len": 5.2
+    },
+    {
+      "i": 11,
+      "start": 31.8,
+      "end": 37.0,
+      "len": 5.2
+    },
+    {
+      "i": 12,
+      "start": 37.0,
+      "end": 41.433,
+      "len": 4.433
+    },
+    {
+      "i": 13,
+      "start": 41.433,
+      "end": 42.867,
+      "len": 1.434
+    },
+    {
+      "i": 14,
+      "start": 42.867,
+      "end": 46.267,
+      "len": 3.4
+    },
+    {
+      "i": 15,
+      "start": 46.267,
+      "end": 49.233,
+      "len": 2.966
+    },
+    {
+      "i": 16,
+      "start": 49.233,
+      "end": 49.367,
+      "len": 0.134
+    },
+    {
+      "i": 17,
+      "start": 49.367,
+      "end": 51.1,
+      "len": 1.733
+    },
+    {
+      "i": 18,
+      "start": 51.1,
+      "end": 51.4,
+      "len": 0.3
+    },
+    {
+      "i": 19,
+      "start": 51.4,
+      "end": 53.398,
+      "len": 1.998
+    }
+  ]
+}

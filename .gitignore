@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+.env
+.env.*
+.DS_Store
+# reference footage belongs to its creator; re-download it instead of committing it
+reference/*.mp4
+reference/shots/
