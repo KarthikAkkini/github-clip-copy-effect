@@ -1,0 +1,1 @@
+# github-clip-copy-effect
